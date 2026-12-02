@@ -1,0 +1,26 @@
+# Python and local environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and release artifacts
+build/
+dist/
+release/
+*.spec.bak
+
+# Large third-party binaries: see tools/ffmpeg/README.md
+tools/ffmpeg/*.exe
+
+# Generated calibration and analysis data
+assets/mask_cache/
+*.analysis.json
+*.metadata.txt
+
+# User media and generated output
+*.mp4
+*.mov
+*.insv
+photos_TB/
+VR360_TB_*/
